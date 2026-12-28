@@ -1,0 +1,643 @@
+{
+  "workflow": "wav_split_60_20_20",
+  "seed": 42,
+  "limitations": {
+    "by_class": {
+      "machine": {
+        "train": {
+          "wavs": 15,
+          "unique_original_groups": 6
+        },
+        "validation": {
+          "wavs": 5,
+          "unique_original_groups": 3
+        },
+        "test": {
+          "wavs": 5,
+          "unique_original_groups": 3
+        }
+      },
+      "machine_fault": {
+        "train": {
+          "wavs": 9,
+          "unique_original_groups": 2
+        },
+        "validation": {
+          "wavs": 3,
+          "unique_original_groups": 1
+        },
+        "test": {
+          "wavs": 3,
+          "unique_original_groups": 1
+        }
+      },
+      "ground_movement": {
+        "train": {
+          "wavs": 1,
+          "unique_original_groups": 1
+        },
+        "validation": {
+          "wavs": 1,
+          "unique_original_groups": 1
+        },
+        "test": {
+          "wavs": 1,
+          "unique_original_groups": 1
+        }
+      },
+      "impact": {
+        "train": {
+          "wavs": 6,
+          "unique_original_groups": 6
+        },
+        "validation": {
+          "wavs": 2,
+          "unique_original_groups": 2
+        },
+        "test": {
+          "wavs": 2,
+          "unique_original_groups": 2
+        }
+      },
+      "person": {
+        "train": {
+          "wavs": 3,
+          "unique_original_groups": 1
+        },
+        "validation": {
+          "wavs": 1,
+          "unique_original_groups": 1
+        },
+        "test": {
+          "wavs": 1,
+          "unique_original_groups": 1
+        }
+      }
+    },
+    "cross_split_original_sources": {
+      "mimii:fan/id_00": {
+        "train": [
+          "DOM/DOM-fault-08.wav",
+          "DOM/DOM-fault-09.wav",
+          "DOM/DOM-fault-11.wav",
+          "DOM/DOM-fault-05.wav",
+          "DOM/DOM-fault-01.wav",
+          "DOM/DOM-fault-13.wav",
+          "DOM/DOM-fault-12.wav",
+          "DOM/DOM-fault-07.wav",
+          "DOM/DOM-normal-10.wav",
+          "DOM/DOM-normal-03.wav",
+          "DOM/DOM-normal-07.wav",
+          "DOM/DOM-normal-11.wav",
+          "DOM/DOM-normal-02.wav",
+          "DOM/DOM-normal-05.wav",
+          "DOM/DOM-normal-09.wav",
+          "DOM/DOM-normal-12.wav",
+          "DOM/DOM-normal-08.wav"
+        ],
+        "validation": [
+          "DOM/DOM-fault-03.wav",
+          "DOM/DOM-fault-06.wav",
+          "DOM/DOM-fault-14.wav",
+          "DOM/DOM-normal-14.wav",
+          "DOM/DOM-normal-06.wav",
+          "DOM/DOM-normal-13.wav"
+        ],
+        "test": [
+          "DOM/DOM-fault-02.wav",
+          "DOM/DOM-fault-15.wav",
+          "DOM/DOM-fault-10.wav",
+          "DOM/DOM-normal-01.wav",
+          "DOM/DOM-normal-15.wav",
+          "DOM/DOM-normal-04.wav"
+        ]
+      },
+      "esc50:1-155858": {
+        "train": [
+          "FAM/FAM-footsteps-04.wav",
+          "FAM/FAM-footsteps-01.wav",
+          "FAM/FAM-footsteps-03.wav"
+        ],
+        "validation": [
+          "FAM/FAM-footsteps-05.wav"
+        ],
+        "test": [
+          "FAM/FAM-footsteps-02.wav"
+        ]
+      },
+      "seismic:s0173a": {
+        "train": [
+          "DOM/DOM-tremor-02.wav"
+        ],
+        "validation": [
+          "DOM/DOM-tremor-03.wav"
+        ],
+        "test": [
+          "DOM/DOM-tremor-01.wav"
+        ]
+      },
+      "esc50:1-19872": {
+        "validation": [
+          "FAM/FAM-vacuum-05.wav"
+        ],
+        "test": [
+          "FAM/FAM-vacuum-04.wav"
+        ]
+      },
+      "esc50:1-23996": {
+        "validation": [
+          "FAM/FAM-washing-02.wav"
+        ],
+        "test": [
+          "FAM/FAM-washing-03.wav"
+        ]
+      }
+    },
+    "warning": "WAV-independent only; related physical/original sources may cross splits."
+  },
+  "split_by_raw_type": {
+    "fault": {
+      "train": 9,
+      "validation": 3,
+      "test": 3
+    },
+    "footsteps": {
+      "train": 3,
+      "validation": 1,
+      "test": 1
+    },
+    "glass": {
+      "train": 3,
+      "validation": 1,
+      "test": 1
+    },
+    "knock": {
+      "train": 3,
+      "validation": 1,
+      "test": 1
+    },
+    "normal": {
+      "train": 9,
+      "validation": 3,
+      "test": 3
+    },
+    "tremor": {
+      "train": 1,
+      "validation": 1,
+      "test": 1
+    },
+    "vacuum": {
+      "train": 3,
+      "validation": 1,
+      "test": 1
+    },
+    "washing": {
+      "train": 3,
+      "validation": 1,
+      "test": 1
+    }
+  },
+  "split_files": {
+    "train": [
+      "DOM/DOM-fault-08.wav",
+      "DOM/DOM-fault-09.wav",
+      "DOM/DOM-fault-11.wav",
+      "DOM/DOM-fault-05.wav",
+      "DOM/DOM-fault-01.wav",
+      "DOM/DOM-fault-13.wav",
+      "TOY/TOY-fault-01.wav",
+      "DOM/DOM-fault-12.wav",
+      "DOM/DOM-fault-07.wav",
+      "FAM/FAM-footsteps-04.wav",
+      "FAM/FAM-footsteps-01.wav",
+      "FAM/FAM-footsteps-03.wav",
+      "FAM/FAM-glass-01.wav",
+      "FAM/FAM-glass-04.wav",
+      "FAM/FAM-glass-05.wav",
+      "FAM/FAM-knock-02.wav",
+      "FAM/FAM-knock-01.wav",
+      "FAM/FAM-knock-04.wav",
+      "DOM/DOM-normal-10.wav",
+      "DOM/DOM-normal-03.wav",
+      "DOM/DOM-normal-07.wav",
+      "DOM/DOM-normal-11.wav",
+      "DOM/DOM-normal-02.wav",
+      "DOM/DOM-normal-05.wav",
+      "DOM/DOM-normal-09.wav",
+      "DOM/DOM-normal-12.wav",
+      "DOM/DOM-normal-08.wav",
+      "DOM/DOM-tremor-02.wav",
+      "FAM/FAM-vacuum-01.wav",
+      "FAM/FAM-vacuum-02.wav",
+      "FAM/FAM-vacuum-03.wav",
+      "FAM/FAM-washing-05.wav",
+      "FAM/FAM-washing-01.wav",
+      "FAM/FAM-washing-04.wav"
+    ],
+    "validation": [
+      "DOM/DOM-fault-03.wav",
+      "DOM/DOM-fault-06.wav",
+      "DOM/DOM-fault-14.wav",
+      "FAM/FAM-footsteps-05.wav",
+      "FAM/FAM-glass-03.wav",
+      "FAM/FAM-knock-05.wav",
+      "DOM/DOM-normal-14.wav",
+      "DOM/DOM-normal-06.wav",
+      "DOM/DOM-normal-13.wav",
+      "DOM/DOM-tremor-03.wav",
+      "FAM/FAM-vacuum-05.wav",
+      "FAM/FAM-washing-02.wav"
+    ],
+    "test": [
+      "DOM/DOM-fault-02.wav",
+      "DOM/DOM-fault-15.wav",
+      "DOM/DOM-fault-10.wav",
+      "FAM/FAM-footsteps-02.wav",
+      "FAM/FAM-glass-02.wav",
+      "FAM/FAM-knock-03.wav",
+      "DOM/DOM-normal-01.wav",
+      "DOM/DOM-normal-15.wav",
+      "DOM/DOM-normal-04.wav",
+      "DOM/DOM-tremor-01.wav",
+      "FAM/FAM-vacuum-04.wav",
+      "FAM/FAM-washing-03.wav"
+    ]
+  },
+  "skipped": [
+    "Excluded pre-existing mix: MIX/MIX-fault-footsteps-01.wav (parents may leak)",
+    "Excluded pre-existing mix: MIX/MIX-normal-impact-02.wav (parents may leak)",
+    "Excluded pre-existing mix: MIX/MIX-fault-tremor-03.wav (parents may leak)",
+    "Placeholder: footsteps-ground",
+    "Placeholder: impact-ground"
+  ],
+  "feature_count": 228,
+  "train_single_windows_per_class": 350,
+  "mixture_targets": {
+    "train": 4000,
+    "validation": 1000,
+    "test": 1200
+  },
+  "mixture_file_pair_reuse": {
+    "train": {
+      "machine+machine_fault": {
+        "unique_file_pairs": 135,
+        "requested_mixes": 400
+      },
+      "machine+ground_movement": {
+        "unique_file_pairs": 15,
+        "requested_mixes": 400
+      },
+      "machine+impact": {
+        "unique_file_pairs": 90,
+        "requested_mixes": 400
+      },
+      "machine+person": {
+        "unique_file_pairs": 45,
+        "requested_mixes": 400
+      },
+      "machine_fault+ground_movement": {
+        "unique_file_pairs": 9,
+        "requested_mixes": 400
+      },
+      "machine_fault+impact": {
+        "unique_file_pairs": 54,
+        "requested_mixes": 400
+      },
+      "machine_fault+person": {
+        "unique_file_pairs": 27,
+        "requested_mixes": 400
+      },
+      "ground_movement+impact": {
+        "unique_file_pairs": 6,
+        "requested_mixes": 400
+      },
+      "ground_movement+person": {
+        "unique_file_pairs": 3,
+        "requested_mixes": 400
+      },
+      "impact+person": {
+        "unique_file_pairs": 18,
+        "requested_mixes": 400
+      }
+    },
+    "validation": {
+      "machine+machine_fault": {
+        "unique_file_pairs": 15,
+        "requested_mixes": 100
+      },
+      "machine+ground_movement": {
+        "unique_file_pairs": 5,
+        "requested_mixes": 100
+      },
+      "machine+impact": {
+        "unique_file_pairs": 10,
+        "requested_mixes": 100
+      },
+      "machine+person": {
+        "unique_file_pairs": 5,
+        "requested_mixes": 100
+      },
+      "machine_fault+ground_movement": {
+        "unique_file_pairs": 3,
+        "requested_mixes": 100
+      },
+      "machine_fault+impact": {
+        "unique_file_pairs": 6,
+        "requested_mixes": 100
+      },
+      "machine_fault+person": {
+        "unique_file_pairs": 3,
+        "requested_mixes": 100
+      },
+      "ground_movement+impact": {
+        "unique_file_pairs": 2,
+        "requested_mixes": 100
+      },
+      "ground_movement+person": {
+        "unique_file_pairs": 1,
+        "requested_mixes": 100
+      },
+      "impact+person": {
+        "unique_file_pairs": 2,
+        "requested_mixes": 100
+      }
+    },
+    "test": {
+      "machine+machine_fault": {
+        "unique_file_pairs": 15,
+        "requested_mixes": 120
+      },
+      "machine+ground_movement": {
+        "unique_file_pairs": 5,
+        "requested_mixes": 120
+      },
+      "machine+impact": {
+        "unique_file_pairs": 10,
+        "requested_mixes": 120
+      },
+      "machine+person": {
+        "unique_file_pairs": 5,
+        "requested_mixes": 120
+      },
+      "machine_fault+ground_movement": {
+        "unique_file_pairs": 3,
+        "requested_mixes": 120
+      },
+      "machine_fault+impact": {
+        "unique_file_pairs": 6,
+        "requested_mixes": 120
+      },
+      "machine_fault+person": {
+        "unique_file_pairs": 3,
+        "requested_mixes": 120
+      },
+      "ground_movement+impact": {
+        "unique_file_pairs": 2,
+        "requested_mixes": 120
+      },
+      "ground_movement+person": {
+        "unique_file_pairs": 1,
+        "requested_mixes": 120
+      },
+      "impact+person": {
+        "unique_file_pairs": 2,
+        "requested_mixes": 120
+      }
+    }
+  },
+  "candidates": [
+    {
+      "configuration": {
+        "n_estimators": 600,
+        "min_samples_leaf": 1,
+        "max_features": "sqrt",
+        "max_depth": null
+      },
+      "validation_composite": 0.8482545351550609,
+      "thresholds": {
+        "machine": 0.25,
+        "machine_fault": 0.25,
+        "ground_movement": 0.5,
+        "impact": 0.5,
+        "person": 0.5
+      },
+      "threshold_audit": {
+        "positive_validation_real_wavs": {
+          "machine": 5,
+          "machine_fault": 3,
+          "ground_movement": 1,
+          "impact": 2,
+          "person": 1
+        },
+        "tuned_labels": [
+          "machine",
+          "machine_fault"
+        ],
+        "fixed_labels": [
+          "ground_movement",
+          "impact",
+          "person"
+        ]
+      }
+    },
+    {
+      "configuration": {
+        "n_estimators": 650,
+        "min_samples_leaf": 2,
+        "max_features": "sqrt",
+        "max_depth": null
+      },
+      "validation_composite": 0.8514593558183152,
+      "thresholds": {
+        "machine": 0.4,
+        "machine_fault": 0.25,
+        "ground_movement": 0.5,
+        "impact": 0.5,
+        "person": 0.5
+      },
+      "threshold_audit": {
+        "positive_validation_real_wavs": {
+          "machine": 5,
+          "machine_fault": 3,
+          "ground_movement": 1,
+          "impact": 2,
+          "person": 1
+        },
+        "tuned_labels": [
+          "machine",
+          "machine_fault"
+        ],
+        "fixed_labels": [
+          "ground_movement",
+          "impact",
+          "person"
+        ]
+      }
+    },
+    {
+      "configuration": {
+        "n_estimators": 700,
+        "min_samples_leaf": 2,
+        "max_features": 0.5,
+        "max_depth": 24
+      },
+      "validation_composite": 0.8176929522631224,
+      "thresholds": {
+        "machine": 0.25,
+        "machine_fault": 0.2,
+        "ground_movement": 0.5,
+        "impact": 0.5,
+        "person": 0.5
+      },
+      "threshold_audit": {
+        "positive_validation_real_wavs": {
+          "machine": 5,
+          "machine_fault": 3,
+          "ground_movement": 1,
+          "impact": 2,
+          "person": 1
+        },
+        "tuned_labels": [
+          "machine",
+          "machine_fault"
+        ],
+        "fixed_labels": [
+          "ground_movement",
+          "impact",
+          "person"
+        ]
+      }
+    },
+    {
+      "configuration": {
+        "n_estimators": 800,
+        "min_samples_leaf": 3,
+        "max_features": 0.7,
+        "max_depth": 32
+      },
+      "validation_composite": 0.8087147227193404,
+      "thresholds": {
+        "machine": 0.5,
+        "machine_fault": 0.25,
+        "ground_movement": 0.5,
+        "impact": 0.5,
+        "person": 0.5
+      },
+      "threshold_audit": {
+        "positive_validation_real_wavs": {
+          "machine": 5,
+          "machine_fault": 3,
+          "ground_movement": 1,
+          "impact": 2,
+          "person": 1
+        },
+        "tuned_labels": [
+          "machine",
+          "machine_fault"
+        ],
+        "fixed_labels": [
+          "ground_movement",
+          "impact",
+          "person"
+        ]
+      }
+    }
+  ],
+  "winner_configuration": {
+    "n_estimators": 650,
+    "min_samples_leaf": 2,
+    "max_features": "sqrt",
+    "max_depth": null
+  },
+  "winner_validation_composite": 0.8514593558183152,
+  "final_thresholds": {
+    "machine": 0.4,
+    "machine_fault": 0.25,
+    "ground_movement": 0.5,
+    "impact": 0.5,
+    "person": 0.5
+  },
+  "refit_on_train_and_validation": true,
+  "refit_note": "Thresholds tuned on pre-refit candidate may be miscalibrated after refit; test is not used to retune.",
+  "test": {
+    "real_single_events": {
+      "count": 12,
+      "exact_match": 0.9166666666666666,
+      "micro_f1": 0.96,
+      "macro_f1": 0.9818181818181818,
+      "hamming_loss": 0.016666666666666666,
+      "per_class": {
+        "machine": {
+          "precision": 0.8333333333333334,
+          "recall": 1.0,
+          "f1": 0.9090909090909091,
+          "support": 5
+        },
+        "machine_fault": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 3
+        },
+        "ground_movement": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 1
+        },
+        "impact": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 2
+        },
+        "person": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 1
+        }
+      }
+    },
+    "synthetic_two_events": {
+      "count": 1200,
+      "exact_match": 0.9008333333333334,
+      "micro_f1": 0.9555927943024717,
+      "macro_f1": 0.9554084773223149,
+      "hamming_loss": 0.035333333333333335,
+      "per_class": {
+        "machine": {
+          "precision": 0.9571428571428572,
+          "recall": 0.9770833333333333,
+          "f1": 0.9670103092783505,
+          "support": 480
+        },
+        "machine_fault": {
+          "precision": 0.977728285077951,
+          "recall": 0.9145833333333333,
+          "f1": 0.9451022604951561,
+          "support": 480
+        },
+        "ground_movement": {
+          "precision": 0.9604166666666667,
+          "recall": 0.9604166666666667,
+          "f1": 0.9604166666666667,
+          "support": 480
+        },
+        "impact": {
+          "precision": 0.9567099567099567,
+          "recall": 0.9208333333333333,
+          "f1": 0.9384288747346072,
+          "support": 480
+        },
+        "person": {
+          "precision": 0.9533468559837728,
+          "recall": 0.9791666666666666,
+          "f1": 0.9660842754367934,
+          "support": 480
+        }
+      }
+    }
+  },
+  "interpretation": "Held-out WAV performance, NOT unseen physical source generalisation; synthetic test mixes reuse held-out parent WAVs."
+}

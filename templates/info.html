@@ -1,0 +1,1424 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1">
+
+  <meta name="theme-color" content="#080c10">
+
+  <title>ECHO — Behind the Instrument</title>
+
+  <link rel="stylesheet"
+        href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body class="echo-info-page">
+
+  <!-- SUBTLE MOVING STARFIELD -->
+  <canvas id="mission-stars" aria-hidden="true"></canvas>
+  <div class="mission-ambient" aria-hidden="true"></div>
+
+  <!-- HEADER -->
+  <header class="mission-header">
+
+    <a class="mission-brand" href="/">
+      <strong>ECHO</strong>
+      <span>PLANETARY EXPLORATION / LAVA TUBE MISSION</span>
+    </a>
+
+    <div class="mission-header-right">
+      <span class="mission-online">
+        <span class="mission-dot"></span>
+        SYSTEM DOCUMENTATION
+      </span>
+
+      <a class="mission-back" href="/">
+        ← BACK TO INSTRUMENT
+      </a>
+    </div>
+
+  </header>
+
+  <main>
+
+    <!-- ========================================
+         01 — INTRODUCTION AND PERFORMANCE
+         ======================================== -->
+
+    <section class="mission-hero" id="overview">
+
+      <div class="mission-hero-index">
+        <span>PLANET ECHO / MISSION RECORD 001</span>
+        <span>ENVIRONMENTAL AWARENESS SYSTEM</span>
+      </div>
+
+      <div class="mission-hero-content">
+
+        <p class="mission-kicker reveal">
+          BEHIND THE INSTRUMENT
+        </p>
+
+        <h1 class="mission-hero-title reveal">
+          FROM VIBRATION<br>
+          <em>TO MEANING.</em>
+        </h1>
+
+        <p class="mission-hero-intro reveal">
+          Our prototype explores a simple idea:
+          what if an astronaut could feel a vibration
+          first, then receive a possible explanation
+          of what caused it?
+        </p>
+
+        <div class="mission-results-intro reveal">
+          <span>MODEL PERFORMANCE / TWO EVENTS</span>
+          <span>1,200 SYNTHETIC TEST MIXTURES</span>
+        </div>
+
+        <div class="mission-metric-grid reveal">
+
+          <div class="mission-metric">
+            <strong>90.1<span>%</span></strong>
+            <span>EXACT MATCH ACCURACY</span>
+            <p>
+              In about 9 out of 10 test mixtures,
+              the model identified both events
+              without adding a wrong one.
+            </p>
+          </div>
+
+          <div class="mission-metric">
+            <strong>95.6<span>%</span></strong>
+            <span>MICRO F1</span>
+            <p>
+              Measures how well the model finds
+              individual events while avoiding
+              false detections.
+            </p>
+          </div>
+
+          <div class="mission-metric">
+            <strong>95.5<span>%</span></strong>
+            <span>MACRO F1</span>
+            <p>
+              Measures how well it performs across
+              all five event types, giving each
+              category equal importance.
+            </p>
+          </div>
+
+        </div>
+
+        <p class="mission-metric-warning reveal">
+          <strong>
+            Promising results, but not yet a test
+            on planet ECHO.
+          </strong>
+          The model was tested using recordings of
+          familiar sounds, such as footsteps, machinery
+          and impacts. Some were combined to simulate
+          two events happening at once. These tests
+          show how well it recognises similar examples,
+          but not how reliably it would recognise
+          unfamiliar vibrations beneath ECHO's surface.
+        </p>
+
+        <div class="mission-secondary-results reveal">
+
+          <span class="mission-mini-label">
+            SINGLE-EVENT TEST
+            <span style="display:block;
+                         margin-top:8px;
+                         color:#94a4ad;
+                         font-weight:400;
+                         letter-spacing:normal;">
+              12 held-out recordings
+            </span>
+          </span>
+
+          <div class="mission-secondary-numbers">
+
+            <div>
+              <strong>91.7%</strong>
+              <span>EXACT MATCH</span>
+            </div>
+
+            <div>
+              <strong>96.0%</strong>
+              <span>MICRO F1</span>
+            </div>
+
+            <div>
+              <strong>98.2%</strong>
+              <span>MACRO F1</span>
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+      <div class="mission-scroll-indicator">
+        <span>UNDERSTAND THE NUMBERS</span>
+        <span aria-hidden="true">↓</span>
+      </div>
+
+    </section>
+
+
+    <!-- ========================================
+         02 — EXPLAINING THE METRICS
+         ======================================== -->
+
+    <section class="mission-section" id="metrics">
+
+      <div class="mission-section-head reveal">
+
+        <span class="mission-kicker">
+          01 / UNDERSTANDING THE RESULTS
+        </span>
+
+        <h2>
+          What does<br>
+          <em>95.6% actually mean?</em>
+        </h2>
+
+        <p>
+          Imagine two things happen at the same time:
+          an astronaut walks across the ground
+          while a nearby object strikes a surface.
+
+          The system needs to recognise both.
+          That is why we use more than one metric.
+        </p>
+
+      </div>
+
+      <!-- SIMPLE EXAMPLE -->
+      <div class="mission-example reveal">
+
+        <span class="mission-mini-label">
+          A SIMPLE EXAMPLE
+        </span>
+
+        <div class="mission-example-pair">
+
+          <div>
+            <span>WHAT ACTUALLY HAPPENED</span>
+            <strong>
+              HUMAN MOVEMENT<br>
+              + IMPACT
+            </strong>
+          </div>
+
+          <div>
+            <span>WHAT THE MODEL PREDICTED</span>
+            <strong>
+              HUMAN MOVEMENT
+            </strong>
+          </div>
+
+        </div>
+
+        <p>
+          The model correctly identified the footsteps,
+          but missed the impact.
+
+          Was the prediction completely correct?
+          <strong>No.</strong>
+
+          Did the model recognise something correctly?
+          <strong>Yes.</strong>
+
+          Different metrics capture these two perspectives.
+        </p>
+
+      </div>
+
+      <div class="mission-definition-list reveal">
+
+        <!-- EXACT MATCH -->
+        <div class="mission-definition">
+
+          <span class="mission-definition-num">01</span>
+
+          <div>
+            <h3>EXACT MATCH ACCURACY</h3>
+
+            <p>
+              The strictest measure.
+              The entire answer must be correct.
+
+              If two events occurred, the model must
+              identify both — no missing events
+              and no extra ones.
+            </p>
+
+            <p style="margin-top:14px;">
+              In our example, Exact Match is
+              <strong style="color:#f3f1ea;">
+                incorrect
+              </strong>
+              because Impact was missed.
+            </p>
+
+          </div>
+
+          <span class="mission-definition-short">
+            COMPLETE ANSWER
+          </span>
+
+        </div>
+
+        <!-- MICRO F1 -->
+        <div class="mission-definition">
+
+          <span class="mission-definition-num">02</span>
+
+          <div>
+            <h3>MICRO F1</h3>
+
+            <p>
+              Instead of checking whether the whole
+              answer was perfect, Micro F1 looks at
+              every individual event detection
+              across all test recordings.
+            </p>
+
+            <p style="margin-top:14px;">
+              It asks two questions:
+              <strong style="color:#f3f1ea;">
+                When the model detects an event,
+                is it usually right?
+              </strong>
+              And
+              <strong style="color:#f3f1ea;">
+                does it find the events that
+                actually happened?
+              </strong>
+            </p>
+
+            <p style="margin-top:14px;">
+              It combines these into one score,
+              balancing false alarms against missed events.
+            </p>
+
+            <p style="margin-top:14px;">
+              In our example, the model gets credit
+              for detecting Human movement but is
+              penalised for missing Impact.
+              That is better than detecting nothing,
+              even though the complete answer is wrong.
+            </p>
+
+          </div>
+
+          <span class="mission-definition-short">
+            EVERY DETECTION
+          </span>
+
+        </div>
+
+        <!-- MACRO F1 -->
+        <div class="mission-definition">
+
+          <span class="mission-definition-num">03</span>
+
+          <div>
+            <h3>MACRO F1</h3>
+
+            <p>
+              Now imagine the model is very good at
+              recognising footsteps and machinery,
+              but struggles with ground movement.
+            </p>
+
+            <p style="margin-top:14px;">
+              A good overall score could hide that weakness.
+              Macro F1 prevents this by measuring
+              each category separately and averaging
+              the five results equally.
+            </p>
+
+            <p style="margin-top:14px;">
+              So Human movement, Impact, Machine activity,
+              Machine fault and Ground movement each
+              contribute equally to this measure.
+            </p>
+
+          </div>
+
+          <span class="mission-definition-short">
+            EVERY CATEGORY
+          </span>
+
+        </div>
+
+      </div>
+
+      <p class="mission-body-note reveal">
+        <strong style="color:#f3f1ea;">
+          The difference:
+        </strong>
+        Exact Match tells us how often the whole answer
+        is right. Micro F1 tells us how well individual
+        event detections work overall. Macro F1 checks
+        whether performance remains balanced across
+        the five categories.
+      </p>
+
+    </section>
+
+
+    <!-- ========================================
+         03 — RANDOM FOREST AND THRESHOLDS
+         ======================================== -->
+
+    <section class="mission-section" id="decisions">
+
+      <div class="mission-section-head reveal">
+
+        <span class="mission-kicker">
+          02 / INSIDE THE MODEL
+        </span>
+
+        <h2>
+          650 trees.<br>
+          <em>One interpretation.</em>
+        </h2>
+
+        <p>
+          The Environmental Awareness System uses
+          a Random Forest: 650 decision trees that
+          examine different patterns in the signal.
+
+          Together, they produce a score for each
+          of the five possible event categories.
+        </p>
+
+      </div>
+
+      <div class="mission-specs reveal">
+
+        <div>
+          <strong>650</strong>
+          <span>DECISION TREES</span>
+        </div>
+
+        <div>
+          <strong>228</strong>
+          <span>AUDIO FEATURES</span>
+        </div>
+
+        <div>
+          <strong>05</strong>
+          <span>EVENT CATEGORIES</span>
+        </div>
+
+        <div>
+          <strong>02</strong>
+          <span>MAXIMUM OUTPUT LABELS</span>
+        </div>
+
+      </div>
+
+      <div class="mission-threshold-section reveal">
+
+        <div class="mission-block-heading">
+
+          <div>
+            <span class="mission-mini-label">
+              HOW PREDICTIONS ARE MADE
+            </span>
+
+            <h3>
+              A score is not yet a decision.
+            </h3>
+          </div>
+
+          <p>
+            Each category has a minimum score
+            it must reach before the system
+            includes that label.
+          </p>
+
+        </div>
+
+        <div class="mission-thresholds">
+
+          <div class="mission-threshold-row">
+            <span>MACHINE ACTIVITY</span>
+            <div class="mission-threshold-track">
+              <i style="left:40%"></i>
+            </div>
+            <strong>0.40</strong>
+            <small>TUNED</small>
+          </div>
+
+          <div class="mission-threshold-row">
+            <span>MACHINE FAULT</span>
+            <div class="mission-threshold-track">
+              <i style="left:25%"></i>
+            </div>
+            <strong>0.25</strong>
+            <small>TUNED</small>
+          </div>
+
+          <div class="mission-threshold-row">
+            <span>GROUND MOVEMENT</span>
+            <div class="mission-threshold-track">
+              <i style="left:50%"></i>
+            </div>
+            <strong>0.50</strong>
+            <small>DEFAULT</small>
+          </div>
+
+          <div class="mission-threshold-row">
+            <span>IMPACT</span>
+            <div class="mission-threshold-track">
+              <i style="left:50%"></i>
+            </div>
+            <strong>0.50</strong>
+            <small>DEFAULT</small>
+          </div>
+
+          <div class="mission-threshold-row">
+            <span>HUMAN MOVEMENT</span>
+            <div class="mission-threshold-track">
+              <i style="left:50%"></i>
+            </div>
+            <strong>0.50</strong>
+            <small>DEFAULT</small>
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- INTERACTIVE THRESHOLD -->
+      <div class="mission-interactive reveal">
+
+        <div class="mission-block-heading">
+
+          <div>
+            <span class="mission-mini-label">
+              INTERACTIVE EXAMPLE
+            </span>
+
+            <h3>
+              When does a machine fault count?
+            </h3>
+          </div>
+
+          <p>
+            Try changing the score below.
+            The threshold remains fixed at 25%.
+          </p>
+
+        </div>
+
+        <label for="mission-score-slider">
+          EXAMPLE MACHINE FAULT SCORE
+        </label>
+
+        <div class="mission-slider-value">
+          <output id="mission-score-output">30%</output>
+          <span>THRESHOLD 25%</span>
+        </div>
+
+        <input
+          id="mission-score-slider"
+          type="range"
+          min="0"
+          max="100"
+          step="1"
+          value="30">
+
+        <div class="mission-slider-scale">
+          <span>0%</span>
+          <span>100%</span>
+        </div>
+
+        <p id="mission-score-result"
+           class="mission-score-result"
+           aria-live="polite">
+          LABEL INCLUDED
+        </p>
+
+        <p class="mission-demo-disclaimer">
+          This is an example, not a live model prediction.
+          A score of 25% is not the same as being
+          25% certain that a real machine is broken.
+        </p>
+
+      </div>
+
+
+      <!-- HOW WE CHOSE THRESHOLDS -->
+      <div class="mission-weighted reveal">
+
+        <span class="mission-mini-label">
+          HOW WE SELECTED THE THRESHOLDS
+        </span>
+
+        <h3 style="
+          font-size:clamp(25px,3.5vw,43px);
+          font-weight:620;
+          letter-spacing:-0.04em;
+          margin:20px 0;">
+          We tested which combination
+          produced the best predictions.
+        </h3>
+
+        <p>
+          First, we trained several Random Forest
+          configurations using the training recordings.
+
+          Then we used a separate validation set
+          to compare their predictions and choose
+          the decision thresholds.
+        </p>
+
+        <p>
+          We cared most about identifying the
+          complete combination of events correctly.
+          But we also wanted to detect individual
+          events reliably and avoid poor performance
+          in particular categories.
+        </p>
+
+        <div class="mission-weighted-formula">
+
+          <div>
+            <strong>60%</strong>
+            <span>EXACT MATCH</span>
+          </div>
+
+          <div>
+            <strong>25%</strong>
+            <span>MICRO F1</span>
+          </div>
+
+          <div>
+            <strong>15%</strong>
+            <span>MACRO F1</span>
+          </div>
+
+        </div>
+
+        <p>
+          These were the weights in our
+          <strong>
+            validation scoring formula
+          </strong>.
+          They are not percentages of the dataset
+          or the model's prediction confidence.
+        </p>
+
+        <p>
+          We optimised the thresholds together,
+          looking for a combination that improved
+          the full set of predictions.
+        </p>
+
+        <p>
+          However, some categories had very few
+          positive validation recordings.
+
+          To avoid choosing unreliable thresholds
+          from such limited examples, we only tuned
+          Machine activity and Machine fault.
+
+          The other three categories kept the
+          default threshold of 0.50.
+        </p>
+
+        <p>
+          The selected configuration achieved a
+          validation score of
+          <strong>0.8515</strong>
+          under this weighted formula.
+
+          The configuration and thresholds were
+          selected before testing.
+          The model was then refitted using both
+          training and validation data, without
+          changing its thresholds based on test results.
+        </p>
+
+        <p>
+          If no category reaches its threshold,
+          the instrument uses the highest-scoring
+          category as a fallback. It displays at
+          most two categories, even if more
+          thresholds are exceeded.
+        </p>
+
+      </div>
+
+    </section>
+
+
+    <!-- ========================================
+         04 — THE HUMAN EXPERIENCE
+         ======================================== -->
+
+    <section class="mission-section" id="experience">
+
+      <div class="mission-section-head reveal">
+
+        <span class="mission-kicker">
+          03 / ASTRONAUT INTERACTION
+        </span>
+
+        <h2>
+          First, feel.<br>
+          <em>Then, understand.</em>
+        </h2>
+
+        <p>
+          On planet ECHO, the instrument is imagined
+          as a way to help a partially sighted astronaut
+          interpret environmental vibrations.
+
+          Instead of immediately announcing an answer,
+          the system lets the astronaut experience
+          the physical signal first.
+        </p>
+
+      </div>
+
+      <div class="mission-process reveal">
+
+        <div>
+          <span>01</span>
+          <h3>VIBRATION</h3>
+          <p>
+            One recording or a mixture of two
+            recordings is prepared.
+          </p>
+        </div>
+
+        <div>
+          <span>02</span>
+          <h3>FEEL</h3>
+          <p>
+            A surface exciter delivers the raw
+            waveform as tactile feedback.
+          </p>
+        </div>
+
+        <div>
+          <span>03</span>
+          <h3>ANALYSE</h3>
+          <p>
+            Once playback finishes, the model
+            analyses the same waveform.
+          </p>
+        </div>
+
+        <div>
+          <span>04</span>
+          <h3>INTERPRET</h3>
+          <p>
+            The system displays and speaks
+            its predicted event categories.
+          </p>
+        </div>
+
+      </div>
+
+      <p class="mission-body-note reveal">
+        The interpretation is delayed on purpose.
+        The vibration comes first, allowing the
+        astronaut to experience the signal before
+        receiving a machine-generated explanation.
+      </p>
+
+    </section>
+
+
+    <!-- ========================================
+         05 — AUDIO FEATURES
+         ======================================== -->
+
+    <section class="mission-section" id="features">
+
+      <div class="mission-section-head reveal">
+
+        <span class="mission-kicker">
+          04 / SIGNAL ANALYSIS
+        </span>
+
+        <h2>
+          What does the<br>
+          <em>model actually see?</em>
+        </h2>
+
+        <p>
+          The model cannot see a person walking
+          or a machine breaking.
+
+          It examines patterns in the recorded
+          vibration: how strong it is, how its
+          frequencies behave and how its texture
+          changes over time.
+        </p>
+
+      </div>
+
+      <div class="mission-feature-note reveal">
+
+        <div>
+          <strong>8 kHz</strong>
+          <span>ANALYSIS SAMPLE RATE</span>
+        </div>
+
+        <div>
+          <strong>1.0 s</strong>
+          <span>ANALYSIS WINDOW</span>
+        </div>
+
+        <div>
+          <strong>0.5 s</strong>
+          <span>WINDOW STEP</span>
+        </div>
+
+      </div>
+
+      <div class="mission-definition-list reveal">
+
+        <div class="mission-definition">
+          <span class="mission-definition-num">01</span>
+
+          <div>
+            <h3>TIME PATTERNS</h3>
+            <p>
+              Is the signal sudden or continuous?
+              Does its strength rise and fall?
+              These features describe how the
+              waveform changes over time.
+            </p>
+          </div>
+        </div>
+
+        <div class="mission-definition">
+          <span class="mission-definition-num">02</span>
+
+          <div>
+            <h3>FREQUENCY PATTERNS</h3>
+            <p>
+              Does the signal contain deep rumbling
+              or higher-frequency activity?
+
+              The model examines different frequency
+              bands, dominant frequencies, spectral
+              contrast and spectral entropy.
+            </p>
+          </div>
+        </div>
+
+        <div class="mission-definition">
+          <span class="mission-definition-num">03</span>
+
+          <div>
+            <h3>SIGNAL TEXTURE</h3>
+            <p>
+              Does the vibration contain repeating,
+              smooth or irregular patterns?
+
+              Mel-spectrum features, 20 MFCC
+              coefficients and their changes help
+              describe the signal's acoustic texture.
+            </p>
+          </div>
+        </div>
+
+      </div>
+
+      <p class="mission-body-note reveal">
+        Together, these measurements form
+        <strong style="color:#f3f1ea;">
+          228 numerical features
+        </strong>
+        used by the Random Forest.
+      </p>
+
+    </section>
+
+
+    <!-- ========================================
+         06 — FIVE CATEGORIES
+         ======================================== -->
+
+    <section class="mission-section" id="categories">
+
+      <div class="mission-section-head reveal">
+
+        <span class="mission-kicker">
+          05 / THE INTERPRETATION VOCABULARY
+        </span>
+
+        <h2>
+          Five possible<br>
+          <em>meanings.</em>
+        </h2>
+
+        <p>
+          For now, the instrument recognises
+          five broad categories.
+
+          Each category is represented by
+          existing terrestrial sound recordings,
+          used as stand-ins for possible events
+          during exploration.
+        </p>
+
+      </div>
+
+      <div class="mission-category-list reveal">
+
+        <div>
+          <span>01</span>
+          <strong>HUMAN MOVEMENT</strong>
+          <small>Footstep recordings</small>
+        </div>
+
+        <div>
+          <span>02</span>
+          <strong>IMPACT</strong>
+          <small>Knocks and sudden impacts</small>
+        </div>
+
+        <div>
+          <span>03</span>
+          <strong>MACHINE ACTIVITY</strong>
+          <small>Normal machine operation</small>
+        </div>
+
+        <div>
+          <span>04</span>
+          <strong>MACHINE FAULT</strong>
+          <small>Abnormal machine-operation sounds</small>
+        </div>
+
+        <div>
+          <span>05</span>
+          <strong>GROUND MOVEMENT</strong>
+          <small>Tremor-like recordings</small>
+        </div>
+
+      </div>
+
+      <p class="mission-body-note reveal">
+        These categories describe the recordings
+        used in our prototype. They have not
+        yet been verified as reliable signatures
+        of real events on planet ECHO.
+      </p>
+
+    </section>
+
+
+    <!-- ========================================
+         07 — TRAINING AND EVALUATION
+         ======================================== -->
+
+    <section class="mission-section" id="training">
+
+      <div class="mission-section-head reveal">
+
+        <span class="mission-kicker">
+          06 / BUILDING THE PROTOTYPE
+        </span>
+
+        <h2>
+          How did we<br>
+          <em>train the system?</em>
+        </h2>
+
+        <p>
+          We taught the model to recognise
+          patterns by giving it examples of
+          recordings with known labels.
+        </p>
+
+      </div>
+
+      <div class="mission-timeline reveal">
+
+        <div>
+          <span>01 / COLLECT</span>
+          <p>
+            We organised existing audio recordings
+            into five event categories, checking
+            for missing or unusable files.
+          </p>
+        </div>
+
+        <div>
+          <span>02 / DIVIDE</span>
+          <p>
+            We divided WAV recordings into
+            training, validation and test sets.
+
+            Training examples teach the model.
+            Validation examples help us choose
+            settings. Test examples evaluate
+            the selected model.
+          </p>
+        </div>
+
+        <div>
+          <span>03 / EXPAND</span>
+          <p>
+            We generated examples containing
+            two simultaneous events by combining
+            different recordings.
+
+            This let us test whether the model
+            could identify overlapping signals.
+          </p>
+        </div>
+
+        <div>
+          <span>04 / SELECT</span>
+          <p>
+            We compared four Random Forest
+            configurations and selected the
+            best one using validation results.
+
+            We also selected class thresholds
+            before looking at test performance.
+          </p>
+        </div>
+
+        <div>
+          <span>05 / EVALUATE</span>
+          <p>
+            Finally, we tested the selected model
+            on 12 held-out single-event WAVs
+            and 1,200 synthetic mixtures.
+          </p>
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- ========================================
+         08 — LIMITATIONS
+         ======================================== -->
+
+    <section class="mission-section mission-limits"
+             id="limitations">
+
+      <div class="mission-section-head reveal">
+
+        <span class="mission-kicker">
+          07 / WHAT REMAINS UNKNOWN
+        </span>
+
+        <h2>
+          A prediction is<br>
+          <em>not a guarantee.</em>
+        </h2>
+
+        <p>
+          Our results show that the model learned
+          to recognise patterns in the examples
+          we gave it.
+
+          But exploring planet ECHO would introduce
+          conditions we have not tested.
+        </p>
+
+      </div>
+
+      <div class="mission-definition-list reveal">
+
+        <div class="mission-definition">
+
+          <span class="mission-definition-num">01</span>
+
+          <div>
+            <h3>WE USED EARTH RECORDINGS</h3>
+
+            <p>
+              The training sounds came from
+              familiar terrestrial sources.
+
+              Vibrations travelling through rock,
+              an astronaut's equipment or the
+              underground environment of planet ECHO
+              could behave very differently.
+            </p>
+          </div>
+
+        </div>
+
+        <div class="mission-definition">
+
+          <span class="mission-definition-num">02</span>
+
+          <div>
+            <h3>NOT ALL TEST SOUNDS WERE TRULY NEW</h3>
+
+            <p>
+              Some different WAV files were derived
+              from the same original recordings.
+
+              This means the model may have
+              encountered related sound patterns
+              during training and testing, even
+              though the WAV files were separate.
+            </p>
+
+            <p style="margin-top:14px;">
+              So our scores may look better than
+              they would on entirely unfamiliar
+              real-world sources.
+            </p>
+          </div>
+
+        </div>
+
+        <div class="mission-definition">
+
+          <span class="mission-definition-num">03</span>
+
+          <div>
+            <h3>MIXTURES WERE CREATED ARTIFICIALLY</h3>
+
+            <p>
+              We combined recorded sounds
+              to simulate overlapping events.
+
+              This is useful for experimenting,
+              but two sounds mixed on a computer
+              are not the same as two vibrations
+              travelling through a real environment.
+            </p>
+          </div>
+
+        </div>
+
+        <div class="mission-definition">
+
+          <span class="mission-definition-num">04</span>
+
+          <div>
+            <h3>HIGH SCORES DO NOT MEAN CERTAINTY</h3>
+
+            <p>
+              The numbers produced by the Random
+              Forest are not calibrated probabilities.
+
+              A model score of 90% does not
+              establish a 90% chance that an
+              event is really occurring.
+            </p>
+          </div>
+
+        </div>
+
+        <div class="mission-definition">
+
+          <span class="mission-definition-num">05</span>
+
+          <div>
+            <h3>THIS IS NOT A SAFETY SYSTEM</h3>
+
+            <p>
+              The prototype does not measure
+              how far away an event is,
+              where it comes from or
+              whether an area is safe.
+
+              Real astronaut use would require
+              further testing of both the model
+              and the tactile hardware.
+            </p>
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- ========================================
+         09 — CONCLUSION
+         ======================================== -->
+
+    <section class="mission-closing">
+
+      <p class="mission-kicker reveal">
+        END OF MISSION RECORD
+      </p>
+
+      <h2 class="reveal">
+        Feel the signal.<br>
+        <em>Question the meaning.</em>
+      </h2>
+
+      <p class="reveal">
+        The Environmental Awareness System
+        explores how physical sensation and
+        machine learning might work together
+        to support a partially sighted
+        astronaut on planet ECHO.
+
+        It offers an interpretation,
+        while leaving room for uncertainty.
+      </p>
+
+      <a href="/" class="mission-end-link reveal">
+        RETURN TO INSTRUMENT
+        <span aria-hidden="true">↗</span>
+      </a>
+
+    </section>
+
+  </main>
+
+  <footer class="mission-footer">
+    <span>PLANET ECHO / ENVIRONMENTAL AWARENESS SYSTEM</span>
+    <span>EXPERIMENTAL HCI PROTOTYPE</span>
+  </footer>
+
+
+  <!-- ========================================
+       PAGE INTERACTIONS
+       ======================================== -->
+
+  <script>
+    (() => {
+      "use strict";
+
+      // ------------------------------------
+      // 1. THRESHOLD DEMONSTRATION
+      // ------------------------------------
+
+      const slider = document.getElementById(
+        "mission-score-slider"
+      );
+
+      const scoreOutput = document.getElementById(
+        "mission-score-output"
+      );
+
+      const decisionOutput = document.getElementById(
+        "mission-score-result"
+      );
+
+      function updateScore() {
+        const score = Number(slider.value);
+        const included = score >= 25;
+
+        scoreOutput.textContent = score + "%";
+
+        decisionOutput.textContent = included
+          ? "LABEL INCLUDED"
+          : "LABEL NOT INCLUDED";
+
+        decisionOutput.classList.toggle(
+          "excluded",
+          !included
+        );
+      }
+
+      slider.addEventListener("input", updateScore);
+      updateScore();
+
+
+      // ------------------------------------
+      // 2. SCROLL REVEALS
+      // ------------------------------------
+
+      const reducedMotion = window.matchMedia(
+        "(prefers-reduced-motion: reduce)"
+      );
+
+      if (
+        "IntersectionObserver" in window &&
+        !reducedMotion.matches
+      ) {
+
+        const observer = new IntersectionObserver(
+          (entries) => {
+            for (const entry of entries) {
+              if (entry.isIntersecting) {
+                entry.target.classList.add("is-visible");
+                observer.unobserve(entry.target);
+              }
+            }
+          },
+          {
+            threshold: 0.05,
+            rootMargin: "0px 0px 50px 0px"
+          }
+        );
+
+        document.querySelectorAll(".reveal")
+          .forEach((element) => {
+            observer.observe(element);
+          });
+
+        document.body.classList.add(
+          "mission-reveals-enabled"
+        );
+      }
+
+
+      // ------------------------------------
+      // 3. MOVING STARFIELD
+      // ------------------------------------
+
+      const canvas = document.getElementById(
+        "mission-stars"
+      );
+
+      const ctx = canvas.getContext("2d");
+
+      if (!ctx) return;
+
+      let width = 0;
+      let height = 0;
+      let scale = 1;
+
+      let stars = [];
+      let frameScheduled = false;
+
+      // Deterministic random generator:
+      // stars don't jump to new positions
+      // every time the user scrolls.
+
+      let seed = 84721;
+
+      function random() {
+        seed = (
+          seed * 1664525 + 1013904223
+        ) >>> 0;
+
+        return seed / 4294967296;
+      }
+
+      function createStars() {
+        seed = 84721;
+
+        const count = Math.min(
+          190,
+          Math.max(
+            80,
+            Math.round(width * height / 7000)
+          )
+        );
+
+        stars = Array.from(
+          { length: count },
+          () => ({
+            x: random() * width,
+            y: random() * height,
+            radius: 0.45 + random() * 0.75,
+            alpha: 0.10 + random() * 0.28,
+            depth: 0.09 + random() * 0.24
+          })
+        );
+      }
+
+      function drawStars() {
+        frameScheduled = false;
+
+        ctx.clearRect(
+          0, 0, width, height
+        );
+
+        const scroll = reducedMotion.matches
+          ? 0
+          : window.scrollY;
+
+        for (const star of stars) {
+
+          const y = (
+            (star.y - scroll * star.depth) % height
+            + height
+          ) % height;
+
+          ctx.beginPath();
+
+          ctx.arc(
+            star.x,
+            y,
+            star.radius,
+            0,
+            Math.PI * 2
+          );
+
+          ctx.fillStyle =
+            `rgba(191,226,209,${star.alpha})`;
+
+          ctx.fill();
+        }
+      }
+
+      function requestStarFrame() {
+        if (frameScheduled) return;
+
+        frameScheduled = true;
+        requestAnimationFrame(drawStars);
+      }
+
+      function resizeStars() {
+        scale = Math.min(
+          window.devicePixelRatio || 1,
+          2
+        );
+
+        width = window.innerWidth;
+        height = window.innerHeight;
+
+        canvas.width = Math.round(
+          width * scale
+        );
+
+        canvas.height = Math.round(
+          height * scale
+        );
+
+        ctx.setTransform(
+          scale, 0, 0, scale, 0, 0
+        );
+
+        createStars();
+        drawStars();
+      }
+
+      resizeStars();
+
+      window.addEventListener(
+        "resize",
+        resizeStars
+      );
+
+      window.addEventListener(
+        "scroll",
+        requestStarFrame,
+        { passive: true }
+      );
+
+      reducedMotion.addEventListener(
+        "change",
+        requestStarFrame
+      );
+
+    })();
+  </script>
+
+</body>
+</html>

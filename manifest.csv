@@ -1,0 +1,64 @@
+file,tier,event_class,trial_set,library,source_file,duration_s,sample_rate,channels,peak_dbfs,speedup,note
+FAM/FAM-knock-01.wav,familiar,knock,spare,"ESC-50 (Piczak 2015, CC BY-NC)",1-101336-A-30.wav,5.0,44100,1,-3,,ESC-50 category door_wood_knock
+FAM/FAM-knock-02.wav,familiar,knock,spare,"ESC-50 (Piczak 2015, CC BY-NC)",1-103995-A-30.wav,5.0,44100,1,-3,,ESC-50 category door_wood_knock
+FAM/FAM-knock-03.wav,familiar,knock,spare,"ESC-50 (Piczak 2015, CC BY-NC)",1-103999-A-30.wav,5.0,44100,1,-3,,ESC-50 category door_wood_knock
+FAM/FAM-knock-04.wav,familiar,knock,spare,"ESC-50 (Piczak 2015, CC BY-NC)",1-26188-A-30.wav,5.0,44100,1,-3,,ESC-50 category door_wood_knock
+FAM/FAM-knock-05.wav,familiar,knock,spare,"ESC-50 (Piczak 2015, CC BY-NC)",1-52290-A-30.wav,5.0,44100,1,-3,,ESC-50 category door_wood_knock
+FAM/FAM-footsteps-01.wav,familiar,footsteps,overlap probe,"ESC-50 (Piczak 2015, CC BY-NC)",1-155858-A-25.wav,5.0,44100,1,-3,,ESC-50 category footsteps
+FAM/FAM-footsteps-02.wav,familiar,footsteps,spare,"ESC-50 (Piczak 2015, CC BY-NC)",1-155858-B-25.wav,5.0,44100,1,-3,,ESC-50 category footsteps
+FAM/FAM-footsteps-03.wav,familiar,footsteps,spare,"ESC-50 (Piczak 2015, CC BY-NC)",1-155858-C-25.wav,5.0,44100,1,-3,,ESC-50 category footsteps
+FAM/FAM-footsteps-04.wav,familiar,footsteps,spare,"ESC-50 (Piczak 2015, CC BY-NC)",1-155858-D-25.wav,5.0,44100,1,-3,,ESC-50 category footsteps
+FAM/FAM-footsteps-05.wav,familiar,footsteps,spare,"ESC-50 (Piczak 2015, CC BY-NC)",1-155858-E-25.wav,5.0,44100,1,-3,,ESC-50 category footsteps
+FAM/FAM-washing-01.wav,familiar,washing,E2 pilot (hum),"ESC-50 (Piczak 2015, CC BY-NC)",1-21896-A-35.wav,5.0,44100,1,-3,,ESC-50 category washing_machine
+FAM/FAM-washing-02.wav,familiar,washing,spare,"ESC-50 (Piczak 2015, CC BY-NC)",1-23996-A-35.wav,5.0,44100,1,-3,,ESC-50 category washing_machine
+FAM/FAM-washing-03.wav,familiar,washing,spare,"ESC-50 (Piczak 2015, CC BY-NC)",1-23996-B-35.wav,5.0,44100,1,-3,,ESC-50 category washing_machine
+FAM/FAM-washing-04.wav,familiar,washing,spare,"ESC-50 (Piczak 2015, CC BY-NC)",1-27165-A-35.wav,5.0,44100,1,-3,,ESC-50 category washing_machine
+FAM/FAM-washing-05.wav,familiar,washing,spare,"ESC-50 (Piczak 2015, CC BY-NC)",1-27166-A-35.wav,5.0,44100,1,-3,,ESC-50 category washing_machine
+FAM/FAM-glass-01.wav,familiar,glass,overlap probe (impact),"ESC-50 (Piczak 2015, CC BY-NC)",1-20133-A-39.wav,5.0,44100,1,-3,,ESC-50 category glass_breaking
+FAM/FAM-glass-02.wav,familiar,glass,spare,"ESC-50 (Piczak 2015, CC BY-NC)",1-84536-A-39.wav,5.0,44100,1,-3,,ESC-50 category glass_breaking
+FAM/FAM-glass-03.wav,familiar,glass,spare,"ESC-50 (Piczak 2015, CC BY-NC)",1-84704-A-39.wav,5.0,44100,1,-3,,ESC-50 category glass_breaking
+FAM/FAM-glass-04.wav,familiar,glass,spare,"ESC-50 (Piczak 2015, CC BY-NC)",1-84705-A-39.wav,5.0,44100,1,-3,,ESC-50 category glass_breaking
+FAM/FAM-glass-05.wav,familiar,glass,spare,"ESC-50 (Piczak 2015, CC BY-NC)",1-85168-A-39.wav,5.0,44100,1,-3,,ESC-50 category glass_breaking
+FAM/FAM-vacuum-01.wav,familiar,vacuum,spare,"ESC-50 (Piczak 2015, CC BY-NC)",1-100210-A-36.wav,5.0,44100,1,-3,,ESC-50 category vacuum_cleaner
+FAM/FAM-vacuum-02.wav,familiar,vacuum,spare,"ESC-50 (Piczak 2015, CC BY-NC)",1-100210-B-36.wav,5.0,44100,1,-3,,ESC-50 category vacuum_cleaner
+FAM/FAM-vacuum-03.wav,familiar,vacuum,spare,"ESC-50 (Piczak 2015, CC BY-NC)",1-19840-A-36.wav,5.0,44100,1,-3,,ESC-50 category vacuum_cleaner
+FAM/FAM-vacuum-04.wav,familiar,vacuum,spare,"ESC-50 (Piczak 2015, CC BY-NC)",1-19872-A-36.wav,5.0,44100,1,-3,,ESC-50 category vacuum_cleaner
+FAM/FAM-vacuum-05.wav,familiar,vacuum,spare,"ESC-50 (Piczak 2015, CC BY-NC)",1-19872-B-36.wav,5.0,44100,1,-3,,ESC-50 category vacuum_cleaner
+DOM/DOM-normal-01.wav,domain,normal,E3 trial,"MIMII (Purohit et al. 2019, CC BY-SA 4.0)",6_dB_fan.zip:fan/id_00/normal/00000000.wav,5.0,44100,1,-3,,"industrial fan id_00, channel 1 of 8, 6 dB SNR set; fault type not labelled per file"
+DOM/DOM-normal-02.wav,domain,normal,E3 trial,"MIMII (Purohit et al. 2019, CC BY-SA 4.0)",6_dB_fan.zip:fan/id_00/normal/00000001.wav,5.0,44100,1,-3,,"industrial fan id_00, channel 1 of 8, 6 dB SNR set; fault type not labelled per file"
+DOM/DOM-normal-03.wav,domain,normal,E3 trial,"MIMII (Purohit et al. 2019, CC BY-SA 4.0)",6_dB_fan.zip:fan/id_00/normal/00000002.wav,5.0,44100,1,-3,,"industrial fan id_00, channel 1 of 8, 6 dB SNR set; fault type not labelled per file"
+DOM/DOM-normal-04.wav,domain,normal,E3 trial,"MIMII (Purohit et al. 2019, CC BY-SA 4.0)",6_dB_fan.zip:fan/id_00/normal/00000003.wav,5.0,44100,1,-3,,"industrial fan id_00, channel 1 of 8, 6 dB SNR set; fault type not labelled per file"
+DOM/DOM-normal-05.wav,domain,normal,E3 trial,"MIMII (Purohit et al. 2019, CC BY-SA 4.0)",6_dB_fan.zip:fan/id_00/normal/00000004.wav,5.0,44100,1,-3,,"industrial fan id_00, channel 1 of 8, 6 dB SNR set; fault type not labelled per file"
+DOM/DOM-normal-06.wav,domain,normal,E3 trial,"MIMII (Purohit et al. 2019, CC BY-SA 4.0)",6_dB_fan.zip:fan/id_00/normal/00000005.wav,5.0,44100,1,-3,,"industrial fan id_00, channel 1 of 8, 6 dB SNR set; fault type not labelled per file"
+DOM/DOM-normal-07.wav,domain,normal,E3 trial,"MIMII (Purohit et al. 2019, CC BY-SA 4.0)",6_dB_fan.zip:fan/id_00/normal/00000006.wav,5.0,44100,1,-3,,"industrial fan id_00, channel 1 of 8, 6 dB SNR set; fault type not labelled per file"
+DOM/DOM-normal-08.wav,domain,normal,E3 trial,"MIMII (Purohit et al. 2019, CC BY-SA 4.0)",6_dB_fan.zip:fan/id_00/normal/00000007.wav,5.0,44100,1,-3,,"industrial fan id_00, channel 1 of 8, 6 dB SNR set; fault type not labelled per file"
+DOM/DOM-normal-09.wav,domain,normal,E3 trial,"MIMII (Purohit et al. 2019, CC BY-SA 4.0)",6_dB_fan.zip:fan/id_00/normal/00000008.wav,5.0,44100,1,-3,,"industrial fan id_00, channel 1 of 8, 6 dB SNR set; fault type not labelled per file"
+DOM/DOM-normal-10.wav,domain,normal,E3 trial,"MIMII (Purohit et al. 2019, CC BY-SA 4.0)",6_dB_fan.zip:fan/id_00/normal/00000009.wav,5.0,44100,1,-3,,"industrial fan id_00, channel 1 of 8, 6 dB SNR set; fault type not labelled per file"
+DOM/DOM-normal-11.wav,domain,normal,E3 trial,"MIMII (Purohit et al. 2019, CC BY-SA 4.0)",6_dB_fan.zip:fan/id_00/normal/00000010.wav,5.0,44100,1,-3,,"industrial fan id_00, channel 1 of 8, 6 dB SNR set; fault type not labelled per file"
+DOM/DOM-normal-12.wav,domain,normal,E3 trial,"MIMII (Purohit et al. 2019, CC BY-SA 4.0)",6_dB_fan.zip:fan/id_00/normal/00000011.wav,5.0,44100,1,-3,,"industrial fan id_00, channel 1 of 8, 6 dB SNR set; fault type not labelled per file"
+DOM/DOM-normal-13.wav,domain,normal,E3 training,"MIMII (Purohit et al. 2019, CC BY-SA 4.0)",6_dB_fan.zip:fan/id_00/normal/00000012.wav,5.0,44100,1,-3,,"industrial fan id_00, channel 1 of 8, 6 dB SNR set; fault type not labelled per file"
+DOM/DOM-normal-14.wav,domain,normal,E3 training,"MIMII (Purohit et al. 2019, CC BY-SA 4.0)",6_dB_fan.zip:fan/id_00/normal/00000013.wav,5.0,44100,1,-3,,"industrial fan id_00, channel 1 of 8, 6 dB SNR set; fault type not labelled per file"
+DOM/DOM-normal-15.wav,domain,normal,E3 training,"MIMII (Purohit et al. 2019, CC BY-SA 4.0)",6_dB_fan.zip:fan/id_00/normal/00000014.wav,5.0,44100,1,-3,,"industrial fan id_00, channel 1 of 8, 6 dB SNR set; fault type not labelled per file"
+DOM/DOM-fault-01.wav,domain,fault,E3 trial,"MIMII (Purohit et al. 2019, CC BY-SA 4.0)",6_dB_fan.zip:fan/id_00/abnormal/00000000.wav,5.0,44100,1,-3,,"industrial fan id_00, channel 1 of 8, 6 dB SNR set; fault type not labelled per file"
+DOM/DOM-fault-02.wav,domain,fault,E3 trial,"MIMII (Purohit et al. 2019, CC BY-SA 4.0)",6_dB_fan.zip:fan/id_00/abnormal/00000001.wav,5.0,44100,1,-3,,"industrial fan id_00, channel 1 of 8, 6 dB SNR set; fault type not labelled per file"
+DOM/DOM-fault-03.wav,domain,fault,E3 trial,"MIMII (Purohit et al. 2019, CC BY-SA 4.0)",6_dB_fan.zip:fan/id_00/abnormal/00000002.wav,5.0,44100,1,-3,,"industrial fan id_00, channel 1 of 8, 6 dB SNR set; fault type not labelled per file"
+DOM/DOM-fault-05.wav,domain,fault,E3 trial,"MIMII (Purohit et al. 2019, CC BY-SA 4.0)",6_dB_fan.zip:fan/id_00/abnormal/00000004.wav,5.0,44100,1,-3,,"industrial fan id_00, channel 1 of 8, 6 dB SNR set; fault type not labelled per file"
+DOM/DOM-fault-06.wav,domain,fault,E3 trial,"MIMII (Purohit et al. 2019, CC BY-SA 4.0)",6_dB_fan.zip:fan/id_00/abnormal/00000005.wav,5.0,44100,1,-3,,"industrial fan id_00, channel 1 of 8, 6 dB SNR set; fault type not labelled per file"
+DOM/DOM-fault-07.wav,domain,fault,E3 trial,"MIMII (Purohit et al. 2019, CC BY-SA 4.0)",6_dB_fan.zip:fan/id_00/abnormal/00000006.wav,5.0,44100,1,-3,,"industrial fan id_00, channel 1 of 8, 6 dB SNR set; fault type not labelled per file"
+DOM/DOM-fault-08.wav,domain,fault,E3 trial,"MIMII (Purohit et al. 2019, CC BY-SA 4.0)",6_dB_fan.zip:fan/id_00/abnormal/00000007.wav,5.0,44100,1,-3,,"industrial fan id_00, channel 1 of 8, 6 dB SNR set; fault type not labelled per file"
+DOM/DOM-fault-09.wav,domain,fault,E3 trial,"MIMII (Purohit et al. 2019, CC BY-SA 4.0)",6_dB_fan.zip:fan/id_00/abnormal/00000008.wav,5.0,44100,1,-3,,"industrial fan id_00, channel 1 of 8, 6 dB SNR set; fault type not labelled per file"
+DOM/DOM-fault-10.wav,domain,fault,E3 trial,"MIMII (Purohit et al. 2019, CC BY-SA 4.0)",6_dB_fan.zip:fan/id_00/abnormal/00000009.wav,5.0,44100,1,-3,,"industrial fan id_00, channel 1 of 8, 6 dB SNR set; fault type not labelled per file"
+DOM/DOM-fault-11.wav,domain,fault,E3 trial,"MIMII (Purohit et al. 2019, CC BY-SA 4.0)",6_dB_fan.zip:fan/id_00/abnormal/00000010.wav,5.0,44100,1,-3,,"industrial fan id_00, channel 1 of 8, 6 dB SNR set; fault type not labelled per file"
+DOM/DOM-fault-12.wav,domain,fault,E3 trial,"MIMII (Purohit et al. 2019, CC BY-SA 4.0)",6_dB_fan.zip:fan/id_00/abnormal/00000011.wav,5.0,44100,1,-3,,"industrial fan id_00, channel 1 of 8, 6 dB SNR set; fault type not labelled per file"
+DOM/DOM-fault-13.wav,domain,fault,E3 training,"MIMII (Purohit et al. 2019, CC BY-SA 4.0)",6_dB_fan.zip:fan/id_00/abnormal/00000012.wav,5.0,44100,1,-3,,"industrial fan id_00, channel 1 of 8, 6 dB SNR set; fault type not labelled per file"
+DOM/DOM-fault-14.wav,domain,fault,E3 training,"MIMII (Purohit et al. 2019, CC BY-SA 4.0)",6_dB_fan.zip:fan/id_00/abnormal/00000013.wav,5.0,44100,1,-3,,"industrial fan id_00, channel 1 of 8, 6 dB SNR set; fault type not labelled per file"
+DOM/DOM-fault-15.wav,domain,fault,E3 training,"MIMII (Purohit et al. 2019, CC BY-SA 4.0)",6_dB_fan.zip:fan/id_00/abnormal/00000014.wav,5.0,44100,1,-3,,"industrial fan id_00, channel 1 of 8, 6 dB SNR set; fault type not labelled per file"
+TOY/TOY-fault-01.wav,domain,fault,fallback if MIMII fails pre-check,"ToyADMOS2 (Harada et al. 2021, CC BY-NC-SA)",toyad2_car_A_anomaly.zip:ToyADMOS2/ToyCar/anomaly/CA001-carA1-speed1-a-damageL_mic1_00001.mp4,5.0,44100,1,-3,,"toy car, damaged wheel (damageL), mic 1"
+DOM/DOM-tremor-01.wav,domain,tremor,E2 pilot (rumble),"InSight SEIS via IRIS/EarthScope FDSN (NASA/JPL/CNES, public)",XB.ELYSE.02.BHU 2019-05-23T02:19 +25 min,5.0,44100,1,-3,x200,"marsquake S0173a, bandpass 0.2-8 Hz, loudest 5 s window"
+DOM/DOM-tremor-02.wav,domain,tremor,overlap probe,"InSight SEIS via IRIS/EarthScope FDSN (NASA/JPL/CNES, public)",XB.ELYSE.02.BHV 2019-05-23T02:19 +25 min,5.0,44100,1,-3,x200,"marsquake S0173a, bandpass 0.2-8 Hz, loudest 5 s window"
+DOM/DOM-tremor-03.wav,domain,tremor,spare,"InSight SEIS via IRIS/EarthScope FDSN (NASA/JPL/CNES, public)",XB.ELYSE.02.BHW 2019-05-23T02:19 +25 min,5.0,44100,1,-3,x200,"marsquake S0173a, bandpass 0.2-8 Hz, loudest 5 s window"
+MIX/MIX-fault-footsteps-01.wav,mixed,fault-footsteps,overlap probe,sum of two library clips,DOM/DOM-fault-13.wav + FAM/FAM-footsteps-01.wav,5.0,44100,1,-3,,"equal-level sum, renormalised to -3 dBFS"
+MIX/MIX-normal-impact-02.wav,mixed,normal-impact,overlap probe,sum of two library clips,DOM/DOM-normal-13.wav + FAM/FAM-glass-01.wav,5.0,44100,1,-3,,"equal-level sum, renormalised to -3 dBFS"
+MIX/MIX-fault-tremor-03.wav,mixed,fault-tremor,overlap probe,sum of two library clips,DOM/DOM-fault-14.wav + DOM/DOM-tremor-02.wav,5.0,44100,1,-3,,"equal-level sum, renormalised to -3 dBFS"
+,domain,footsteps-ground,MISSING,ReVibe / GaitVibe (geophone),,5.0,44100,1,-3,,not on an open host reachable from here; add manually
+,domain,impact-ground,MISSING,Patras Impact Events (PZT),,5.0,44100,1,-3,,not on an open host reachable from here; add manually
